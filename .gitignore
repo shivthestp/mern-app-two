@@ -1,0 +1,16 @@
+# 🔑 Environment Variables
+.env
+*.log
+
+# 📦 Dependency folders
+/node_modules
+/backend/node_modules
+/frontend/node_modules
+
+# ⚛️ React Build Output (Frontend)
+/frontend/dist
+/frontend/build
+/frontend/out
+
+# 🖥️ Backend/Deployment Specific
+/backend/dist

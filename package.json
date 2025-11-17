@@ -1,0 +1,18 @@
+{
+  "name": "mern-app-two",
+  "version": "1.0.0",
+  "description": "NGINX Setup Test App 2",  
+  "scripts": {
+    "build": "cd frontend && npm run build",
+    "start": "pm2 start ecosystem.config.js --env production", 
+    "stop": "pm2 stop mern-app-two",
+    "deploy": "npm run build && npm run start"     
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
